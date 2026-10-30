@@ -60,8 +60,6 @@ tribuneindia
 Lok Sabha answer, Ministry of Agriculture (2011). It reports 6 to 8 intermediaries for agricultural produce, and a 32% to 68% producer share for fruits, vegetables and flowers. eparlib.nic.in 
 eparlib
 
-For your slide 2, I suggest replacing “four intermediaries” with “up to 6 to 8”, citing the Lok Sabha answer. Use the RBI range for the farmer share.
-
 2. Waste and dumping
 Lok Sabha answer on spoilage (2023 and later). Estimated harvest and post-harvest losses are 6.02% to 15.88% for fruits and 4.87% to 12.44% for vegetables, depending on whether the ICAR-CIPHET or NABCONS study is used. eparlib.nic.in 
 eparlib
@@ -75,8 +73,6 @@ A limitation of Uzhavar Sandhai. In Tiruvallur, farmers preferred street-hawking
 dtnext
 e-NAM (national electronic mandi platform). By February 2024 it had integrated 1,389 mandis in 23 states and 4 UTs, with more than 1.77 crore farmers registered. PIB factsheet 
 pib
-
-Uzhavar Sandhai and e-NAM are both supply-side or trader-side markets. Pasumai Pool pools consumer demand first and adds shared-trip logistics and the price-split ledger. Say this explicitly in your “unique” slide.
 
 4. Technical approach
 Mandi price data for the fair-price band. Agmarknet provides daily price and arrival data for more than 300 commodities from wholesale markets across India. Open data listing. The dataset is also on data.gov.in, and its portal is agmarknet.gov.in. 
