@@ -114,8 +114,69 @@ Route pooling, even if it is a simplified demo.
 
 ## Impact and Benefits
 
-1. On Farmers: A larger share of the price, earlier and more certain payment, less dumping.
-2. On Consumers and Society: Fresher produce at lower prices, with full price transparency. Less       food waste, local jobs at hubs and shops, and a model other states can copy.
+1. Benefits for each audience
+
+###Farmers (primary users)
+
+Higher income. Fewer hands between farm and buyer means less margin taken along the way. In RBI's survey, traders and retailers together took more than 50% of the consumer price for most perishable crops. Pasumai Pool replaces part of that chain with a fixed, visible hub and pickup fee. 
+drishtiias
+Price certainty. The fair-price band is shown before harvest, so the farmer knows the minimum they will get.
+Less guesswork and less dumping. Farmers harvest against confirmed orders instead of hoping to find a buyer.
+Faster, direct payment. UPI payment goes to the farmer's bank account, with no commission agent holding money.
+Better bargaining position. The ledger shows every rupee, so no one can hide a margin.
+Easier planning. Seeing aggregated demand over weeks helps farmers decide what to grow.
+
+###Consumers
+
+Fresher produce. Harvest-to-plate time is shorter, because produce moves in one planned trip.
+Lower or fairer prices. Fewer margins and pooled delivery should lower the price. The pilot has to confirm the saving.
+Transparency. Consumers see where their money goes and who grew the food, through the QR code.
+Convenience at low cost. Pickup at a nearby shop avoids doorstep delivery charges.
+Predictable weekly supply. Pre-orders make repeat purchasing simple.
+
+Pickup-point shopkeepers (kirana stores, ration shops)
+
+Extra footfall and a fixed commission with no stock risk, since produce is pre-ordered. They become partners instead of competitors.
+
+Transporters (return-trip truck and tempo owners)
+
+Income from legs that would otherwise run empty, with more steady loads.
+
+Hub workers and local youth
+
+Local jobs in grading, weighing, packing and QR tagging.
+
+###Government agencies and FPOs
+
+Data. Pooled demand and price data show real demand and supply gaps.
+A delivery channel. Farmer Producer Organisations can use the platform as a ready sales channel.
+A complement to existing schemes. It adds to Uzhavar Sandhai and e-NAM rather than replacing them.
+2. Benefits for society
+Rural livelihoods and distress. More stable income reduces the pressure to take distress sales and makes small farming more viable.
+Food affordability and access. Lower consumer prices and a steady supply help low and middle-income households, especially in the neighbourhoods where pickup points are located.
+Nutrition. Fresher, more affordable fruit and vegetables make a healthier diet more reachable.
+Fairness and trust. Open price breakdowns reduce suspicion between farmers, traders and consumers.
+Local employment. Jobs at hubs, shops and transport reduce migration out of villages.
+Inclusion. A voice-based Tamil UI and local agri-volunteers let farmers with low digital literacy take part.
+Women's participation. Women farmers and self-help groups can run micro-hubs and grading, and earn income from that role.
+A scalable model. The same design applies to other crops, districts and states.
+3. Benefits for the environment
+Less food waste. Estimated harvest and post-harvest losses are 6.02% to 15.88% for fruits and 4.87% to 12.44% for vegetables. Demand-first harvesting targets the part of that loss caused by selling without a confirmed buyer. 
+eparlib
+Lower emissions per kilogram. Pooled, ward-level deliveries and use of existing return trips mean fewer new vehicle kilometres than separate trips by each farmer or buyer. No new delivery fleet is created.
+Fewer resources wasted. Wasted food also wastes the water, fertiliser, land and energy used to grow it.
+Less methane from rotting produce. Less waste dumped in landfills or open areas means less methane.
+Shorter supply chains. Moving produce from nearby clusters to nearby wards reduces transport distance.
+Less packaging. Bulk movement to pickup points can use reusable crates, which cuts single-use packaging.
+Better crop planning. Demand data can encourage seasonal and locally suited crops, reducing overproduction of a single crop.
+
+For the emission claim, calculate it for your pilot. For example, compare kilometres per kilogram for the shared-trip model against the traditional chain, and say that it depends on your route data.
+
+4. Economic benefits
+More of the consumer rupee stays in rural areas.
+Lower cost per kilogram for logistics as volume grows.
+A lower-capital model (no fleet or warehouse), which makes it easier to start and scale.
+
 
 ## Research and References
 1. Problem: intermediaries and farmer share of price
