@@ -34,7 +34,75 @@ Our solution: Pool the demand First.
 5. Pick-Up: Collect at a ward kirana or society gate.
 
 ## Technical Approach
+```
+1. Platforms
+Mobile app (Android first): Farmers, consumers and pickup-point shopkeepers all use it, with a different screen set for each role.
+Web admin dashboard (simple): Hub staff and coordinators use it to see orders, lots and the ledger.
+Backend server and database: These hold the matching, pricing and ledger logic.
+2. Programming languages
+Language	Used for
+Dart (Flutter)	The mobile app, from one codebase
+Python	Backend APIs, price forecasting, route pooling, ledger logic
+SQL	Database queries (PostgreSQL)
+JavaScript / HTML / CSS (optional)	The admin dashboard, if you build it as a web page. Flutter Web can replace it.
 
+Python is the main language. If your team doesn't know Dart, use React Native (JavaScript) instead of Flutter.
+
+3. Tech stack by layer
+Layer	Technology	Why
+Mobile UI	Flutter	One codebase, good Tamil text support
+Backend API	FastAPI (Python)	Fast to build, auto-generates API docs
+Database	PostgreSQL, with the PostGIS extension	Orders and ledger, plus location queries for the nearest hub or pickup point
+Authentication	Phone OTP login (Firebase Auth or similar) and JWT tokens	Farmers and consumers log in with a phone number
+Forecasting	pandas, scikit-learn, Prophet	Fair-price band from Agmarknet history
+Route pooling	Google OR-Tools (vehicle routing)	Groups hub lots onto return-trip vehicles
+Ledger	SHA-256 hashing (Python hashlib) in a PostgreSQL table	Each entry stores the hash of the previous one, so edits are detectable
+QR codes	Flutter QR generate and scan packages	Lot tagging and pickup verification
+Notifications	Firebase Cloud Messaging, plus SMS for farmers	Order and harvest reminders
+Maps	OpenStreetMap or Google Maps API	Pickup points and routes
+Payments	A UPI-capable payment gateway (for example Razorpay or Cashfree)	Individual developers normally integrate UPI through a gateway. Use sandbox mode for the demo.
+Hosting	A cloud free tier (AWS, Azure, GCP, Render) with Docker	Easy to deploy and demo
+Version control	Git and GitHub	Team collaboration
+4. External data and APIs
+Agmarknet / data.gov.in: Historical mandi prices for the forecast. You need a free data.gov.in API key. The portal is sometimes slow or down, so download and cache a dataset.
+Weather API (optional): Harvest and delivery planning.
+Map and geocoding API: Distances and pickup-point lookup.
+5. Main database tables
+
+users (with role), farmers, crops, harvest_offers, consumer_orders, ward_demand_pools, hubs, lots (with QR id), vehicles_trips, pickup_points, price_bands, and ledger_entries (order id, farmer share, transport, hub, shop commission, platform fee, previous hash, hash).
+
+6. Functional requirements
+Role-based sign-up and login for farmer, consumer, shopkeeper and admin.
+Farmers post crop, quantity and harvest date.
+Consumers pre-order for the next cycle and pick a pickup point.
+Orders are pooled per ward and crop, then matched to farmers.
+The system computes a fair-price band for each crop.
+Hub staff grade lots and attach QR tags.
+Trips are pooled and tracked.
+The consumer scans a QR code to collect the order.
+Every order shows its price breakdown from the ledger.
+7. Non-functional requirements
+Language: Tamil and English UI, with voice input for farmers (device speech-to-text support varies, so test it).
+Low connectivity: Farmer screens cache data locally and sync when the network returns.
+Security: HTTPS, hashed credentials, role-based access, and no payment card data stored on your servers.
+Performance: Responses within a couple of seconds on a normal mobile network.
+Scalability: Stateless API servers behind a load balancer when you grow beyond the pilot.
+8. Development environment
+Computer: A laptop with 8 GB RAM or more (16 GB is more comfortable for the Android emulator).
+Tools: VS Code and Android Studio, Flutter SDK, Python 3 with a virtual environment, PostgreSQL, Postman for testing APIs, Git, and Figma for UI mockups.
+Test device: One real Android phone, which is better than relying on the emulator.
+9. User device requirements
+
+An ordinary Android smartphone with mobile data. The app should work on low-end phones, so keep images small and avoid heavy animations.
+
+10. Suggested build order for the hackathon prototype
+Login, plus the farmer and consumer screens.
+Ward demand pooling, with dummy data.
+Fair-price band from a downloaded Agmarknet dataset.
+The price-split ledger with hash chaining.
+QR lot tagging and pickup.
+Route pooling, even if it is a simplified demo.
+```
 <img width="1481" height="833" alt="image" src="https://github.com/user-attachments/assets/761ef03b-3d1b-4047-8f74-9ba849f2db85" />
 
 
